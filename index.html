@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blender Shortcuts – Hull Style</title>
+
+<style>
+    body {
+        margin: 0;
+        background: #0b0f17;
+        font-family: "Poppins", sans-serif;
+        color: #e8e8e8;
+    }
+
+    h1 {
+        text-align: center;
+        padding: 40px 0 20px;
+        font-size: 40px;
+        font-weight: 700;
+        color: #7db7ff;
+        text-transform: uppercase;
+    }
+
+    .container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+        gap: 25px;
+        padding: 0 40px 40px;
+    }
+
+    .card {
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(135, 206, 255, 0.2);
+        border-radius: 22px;
+        padding: 25px;
+        backdrop-filter: blur(14px);
+        box-shadow: 0 0 15px rgba(0, 157, 255, 0.18);
+        transition: 0.25s ease;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 0 25px rgba(0, 157, 255, 0.3);
+    }
+
+    .title {
+        font-size: 24px;
+        margin-bottom: 15px;
+        color: #78baff;
+        font-weight: 600;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+    }
+
+    ul {
+        padding-left: 18px;
+        line-height: 1.7;
+        font-size: 15px;
+    }
+
+    li span {
+        color: #9cd3ff;
+        font-weight: 600;
+    }
+</style>
+</head>
+<body>
+
+<h1>Blender Shortcut Cheatsheet</h1>
+
+<div class="container">
+
+    <div class="card">
+        <div class="title">LAYOUTS</div>
+        <ul>
+            <li><span>Left Click:</span> Select</li>
+            <li><span>Right Click:</span> Context Menu</li>
+            <li><span>N:</span> Toggle Sidebar</li>
+            <li><span>T:</span> Toggle Tools</li>
+            <li><span>Ctrl + Space:</span> Maximize Area</li>
+            <li><span>Q:</span> Favorites</li>
+            <li><span>F3:</span> Search</li>
+            <li><span>Ctrl + Z:</span> Undo</li>
+            <li><span>Ctrl + Shift + Z:</span> Redo</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <div class="title">FIELDS</div>
+        <ul>
+            <li><span>Ctrl + C:</span> Copy Field</li>
+            <li><span>Ctrl + V:</span> Paste Field</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <div class="title">SCENE GRAPH</div>
+        <ul>
+            <li><span>C:</span> New Collection</li>
+            <li><span>M:</span> Move to Collection</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <div class="title">VIEW</div>
+        <ul>
+            <li><span>Mouse Wheel:</span> Rotate</li>
+            <li><span>Shift + Wheel:</span> Truck / Pedestal</li>
+            <li><span>Ctrl + Wheel:</span> Zoom</li>
+            <li><span>.</span> or <span>,:</span> Focus</li>
+            <li><span>5:</span> Ortho/Persp</li>
+            <li><span>1 / 3 / 7:</span> Axis Views</li>
+            <li><span>Ctrl + 0:</span> Set Active Camera</li>
+            <li><span>Z:</span> Shading</li>
+            <li><span>Alt + Z:</span> X-ray</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <div class="title">OBJECT MODE</div>
+        <ul>
+            <li><span>Shift + A:</span> Add Object</li>
+            <li><span>X:</span> Delete</li>
+            <li><span>G:</span> Move</li>
+            <li><span>R:</span> Rotate</li>
+            <li><span>S:</span> Scale</li>
+            <li><span>Shift + D:</span> Duplicate</li>
+            <li><span>Alt + D:</span> Linked Duplicate</li>
+            <li><span>H:</span> Hide</li>
+            <li><span>Ctrl + A:</span> Apply Transforms</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <div class="title">SELECTION</div>
+        <ul>
+            <li><span>A:</span> Select All</li>
+            <li><span>A,A:</span> Deselect All</li>
+            <li><span>B:</span> Box Select</li>
+            <li><span>C:</span> Circle Select</li>
+            <li><span>Ctrl + I:</span> Invert</li>
+            <li><span>Shift + Click:</span> Add/Remove</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <div class="title">EDIT MODE</div>
+        <ul>
+            <li><span>Tab:</span> Toggle Edit</li>
+            <li><span>1/2/3:</span> Vertex/Edge/Face</li>
+            <li><span>E:</span> Extrude</li>
+            <li><span>I:</span> Inset</li>
+            <li><span>Ctrl + B:</span> Bevel</li>
+            <li><span>Ctrl + R:</span> Loop Cut</li>
+            <li><span>K:</span> Knife</li>
+            <li><span>Alt + M:</span> Merge</li>
+            <li><span>Ctrl + L:</span> Select Island</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <div class="title">CURVES</div>
+        <ul>
+            <li><span>C:</span> Toggle Open</li>
+            <li><span>V:</span> Handle Type</li>
+            <li><span>Alt + S:</span> Thickness</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <div class="title">RENDERING</div>
+        <ul>
+            <li><span>F12:</span> Render</li>
+            <li><span>Ctrl + B:</span> Render Region</li>
+            <li><span>Ctrl + Alt + B:</span> Clear Region</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <div class="title">TIMELINE</div>
+        <ul>
+            <li><span>Arrow Keys:</span> Move Frames</li>
+            <li><span>I:</span> Insert Keyframe</li>
+            <li><span>T:</span> Interpolation</li>
+            <li><span>P:</span> Range</li>
+            <li><span>Alt + P:</span> Reset Range</li>
+        </ul>
+    </div>
+
+</div>
+
+</body>
+</html>
